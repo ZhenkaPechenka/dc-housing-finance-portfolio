@@ -1,0 +1,16 @@
+# Raw downloads (re-created by the notebook; the raw CSV contains personal contact details)
+data/raw/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
