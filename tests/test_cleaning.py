@@ -115,3 +115,11 @@ def test_coordinate_imputation_recovers_affine_points():
     out = hfa.impute_coordinates(df)
     assert out["coord_imputed"].sum() == 5
     assert np.allclose(out[["latitude", "longitude"]], truth, atol=1e-9)
+
+
+def test_redact_contacts_removes_email_and_phone():
+    s = pd.Series(["Acme Housing Corp 202-555-0147, jane.doe@example.org", "Plain Sponsor LLC", None])
+    out = hfa.redact_contacts(s)
+    assert out.iloc[0] == "Acme Housing Corp"
+    assert out.iloc[1] == "Plain Sponsor LLC"
+    assert pd.isna(out.iloc[2])
