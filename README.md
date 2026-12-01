@@ -4,6 +4,8 @@ English · [Español](README.es.md)
 
 Exploratory, geographic and insight-driven analysis of the DC Housing Finance Agency (DCHFA) multifamily portfolio: 211 affordable-housing projects, ~28,100 units and $3.18B in original loan balance (loans closed 1991–2021).
 
+Live app: https://dc-housing-finance-portfolio.streamlit.app/ (map, ward comparison, timeline, expiring affordability, filterable table). Run it locally with `streamlit run streamlit_app.py`.
+
 ![Static map](reports/figures/13_static_map.png)
 
 ## Questions answered
